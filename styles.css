@@ -1,0 +1,192 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #eef5d8;
+}
+
+header {
+  background: #86c689;
+  color: rgb(234, 221, 221);
+  text-align: center;
+  padding: 20px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+header h1 {
+  font-size: 70px; 
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  margin-bottom: 5px;
+}
+
+header p {
+  font-size: 30px; /* ~19px */
+  text-align: center;
+  font-style: italic;
+  margin-top: 0;
+  opacity: 0.9; /* softer look */
+}
+
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: white;
+  background: rgba(255,255,255,0.2);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+section {
+  padding: 20px;
+}
+
+h2 {
+  color: #2d8f4a;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* exactly 3 per row */
+  gap: 15px;
+}
+
+.product {
+  background: rgb(255, 255, 255);
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  aspect-ratio: 1 / 1; /* perfect square */
+  object-fit: cover;   /* crops to fit square */
+  border-radius: 8px;
+}
+
+.price {
+  font-weight: bold;
+  color: #4db96d;
+}
+
+ul {
+  list-style: "🌱 ";
+}
+
+form {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  max-width: 300px;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #125626;
+  color: rgb(245, 236, 236);
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #256b38;
+}
+
+.product:hover {
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+  transform: scale(1.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #fbefe0;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+
+  #about {
+  text-align: center;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+#about h2 {
+  font-size: 2rem;
+  color: #2d8f4a;
+  margin-bottom: 15px;
+}
+
+#about p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+
+}#contact form {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  max-width: 600px; /* longer form width */
+  margin: 0 auto;   /* center horizontally */
+}
+
+#contact form input,
+#contact form textarea {
+  width: 100%;        
+  padding: 12px;      
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+#contact form button {
+  width: 100%;        
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 6px;
+  background: #2d8f4a;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#contact form button:hover {
+  background: #256b38;
+}
+#contact form button:hover {
+  background: #256b38;
+}
+
+/* About section styling inside footer */
+footer #about {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+footer #about p {
+  font-size: 1rem;
+  line-height: 1.4;
+  color: #444;
+}
